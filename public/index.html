@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ремстройкапитал</title>
+  <meta name="description" content="Ремстройкапитал — ремонт, строительство, фасадные и кровельные работы под ключ в Новосибирске." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="mainPage" class="page active">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="brand" href="#home">Ремстройкапитал</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#cartSection">Корзина <span class="mini-badge" id="cartCount">0</span></a>
+          <a href="#services">Услуги</a>
+          <a href="#catalog">Каталог</a>
+          <a href="#payment" class="payment-open-link">Оплата</a>
+          <a href="#about">О компании</a>
+          <a href="#faq">FAQ</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-brand" href="#request">Оставить заявку</a>
+          <button class="profile-btn" id="openProfileBtn" type="button">👤</button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="fade-up">
+          <div class="badge-soft">Строительство, ремонт и отделка под ключ</div>
+          <h1>Ремонт и строительство с ощущением премиального сервиса</h1>
+          <p>Ведём квартиры, дома и коммерческие объекты от замера до сдачи: прозрачная смета, аккуратные этапы, контроль сроков и понятная связь на каждом шаге.</p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-brand">Рассчитать проект</a>
+            <a href="#catalog" class="btn btn-outline">Смотреть услуги</a>
+          </div>
+          <div class="hero-proof" aria-label="Ключевые преимущества">
+            <div><strong>12+</strong><span>направлений работ</span></div>
+            <div><strong>24 ч</strong><span>на первичный расчёт</span></div>
+            <div><strong>1 договор</strong><span>на работы и сроки</span></div>
+          </div>
+        </div>
+        <div class="hero-art fade-up" aria-label="Премиальный интерьер после ремонта"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <span class="badge-soft">Почему выбирают нас</span>
+        <h2 class="section-title top-gap">Основные преимущества компании</h2>
+        <div class="grid grid-4 top-gap-lg">
+          <article class="feature-card fade-up"><div class="icon-box">🛡️</div><h3>Гарантия качества</h3><p class="section-subtitle">Работаем по договору, соблюдаем сроки и держим прозрачную коммуникацию.</p></article>
+          <article class="feature-card fade-up"><div class="icon-box">👷</div><h3>Опытные специалисты</h3><p class="section-subtitle">Подбираем решения под объект, бюджет и технические требования заказчика.</p></article>
+          <article class="feature-card fade-up"><div class="icon-box">📋</div><h3>Прозрачная смета</h3><p class="section-subtitle">Формируем понятный расчёт стоимости и помогаем выбрать лучший вариант.</p></article>
+          <article class="feature-card fade-up"><div class="icon-box">📞</div><h3>Быстрая связь</h3><p class="section-subtitle">Оперативно отвечаем на звонки, заявки и сообщения через сайт и Telegram.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <span class="badge-soft">Каталог</span>
+        <h2 class="section-title top-gap">Популярные направления работ</h2>
+        <p class="section-subtitle">Быстрый выбор основных услуг: каждая карточка ведёт на подробный расчёт и добавляется в корзину для заявки.</p>
+        <div class="catalog-scroll catalog-grid top-gap-lg">
+          <div class="catalog-item fade-up"><div class="catalog-card featured-card"><div class="mock-img repair"></div><div class="catalog-body"><span class="card-kicker">Жилые объекты</span><h3>Ремонт квартир</h3><p class="section-subtitle">Косметический, капитальный и дизайнерский ремонт жилых помещений.</p><div class="catalog-meta"><span>Смета</span><span>Материалы</span><span>Сдача</span></div><div class="catalog-actions"><span class="catalog-price" id="price-flat">от 6 500 ₽/м²</span><button class="btn btn-brand order-btn" data-service="flat">Заказать</button></div></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img facade"></div><div class="catalog-body"><span class="card-kicker">Наружные работы</span><h3>Фасадные работы</h3><p class="section-subtitle">Монтаж фасадов, утепление и восстановление внешнего вида здания.</p><div class="catalog-meta"><span>Утепление</span><span>Монтаж</span><span>Финиш</span></div><div class="catalog-actions"><span class="catalog-price" id="price-facade">от 2 900 ₽/м²</span><button class="btn btn-brand order-btn" data-service="facade">Заказать</button></div></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img roof"></div><div class="catalog-body"><span class="card-kicker">Дом и коттедж</span><h3>Кровельные работы</h3><p class="section-subtitle">Монтаж, ремонт и обслуживание кровли для частных и коммерческих объектов.</p><div class="catalog-meta"><span>Диагностика</span><span>Монтаж</span><span>Гарантия</span></div><div class="catalog-actions"><span class="catalog-price" id="price-roof">от 3 400 ₽/м²</span><button class="btn btn-brand order-btn" data-service="roof">Заказать</button></div></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img office"></div><div class="catalog-body"><span class="card-kicker">Бизнес-помещения</span><h3>Ремонт офисов</h3><p class="section-subtitle">Комплексное обновление коммерческих помещений с учётом задач бизнеса.</p><div class="catalog-meta"><span>План</span><span>Сроки</span><span>Контроль</span></div><div class="catalog-actions"><span class="catalog-price" id="price-office">от 5 200 ₽/м²</span><button class="btn btn-brand order-btn" data-service="office">Заказать</button></div></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="productCatalog">
+      <div class="container">
+        <span class="badge-soft">Каталог товаров</span>
+        <h2 class="section-title top-gap">Категории товаров</h2>
+        <p class="section-subtitle">Товарные группы оформлены как витрина: можно открыть категорию, выбрать позицию и добавить её в корзину для заявки.</p>
+        <div class="catalog-scroll catalog-grid top-gap-lg">
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img kitchen"></div><div class="catalog-body"><span class="card-kicker">Интерьер</span><h3>Кухни</h3><div class="category-preview"><span>Мебель для кухни</span><span>Кухонные гарнитуры</span><span>Бытовая техника для кухни</span></div><button class="btn btn-brand category-open-btn" data-category="kitchens">Открыть категорию</button></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img storage"></div><div class="catalog-body"><span class="card-kicker">Системы</span><h3>Хранение</h3><div class="category-preview"><span>Стеллажные системы</span><span>Ёмкости для хранения</span><span>Аксессуары</span></div><button class="btn btn-brand category-open-btn" data-category="storage">Открыть категорию</button></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img decor"></div><div class="catalog-body"><span class="card-kicker">Финиш</span><h3>Декор</h3><div class="category-preview"><span>Обои</span><span>Постеры</span><span>Зеркала</span></div><button class="btn btn-brand category-open-btn" data-category="decor">Открыть категорию</button></div></div></div>
+          <div class="catalog-item fade-up"><div class="catalog-card"><div class="mock-img furniture"></div><div class="catalog-body"><span class="card-kicker">Комплектация</span><h3>Мебель</h3><div class="category-preview"><span>Шкафы</span><span>Гардеробные системы</span><span>Мягкая мебель</span></div><button class="btn btn-brand category-open-btn" data-category="furniture">Открыть категорию</button></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="calculator">
+      <div class="container">
+        <span class="badge-soft">Онлайн-калькулятор</span>
+        <h2 class="section-title top-gap">Предварительный расчёт</h2>
+        <div class="grid grid-2 top-gap-lg">
+          <div class="detail-card fade-up">
+            <h3 class="card-title">Как работает калькулятор</h3>
+            <p class="section-subtitle">Стоимость зависит от площади, типа услуги, уровня материалов и срочности.</p>
+          </div>
+          <div class="calc-card fade-up">
+            <div class="form-grid">
+              <div><label>Площадь, м²</label><input type="number" id="advancedArea" value="30" min="1"></div>
+              <div><label>Тип услуги</label><select id="advancedService"><option value="flat">Ремонт квартир</option><option value="facade">Фасадные работы</option><option value="roof">Кровельные работы</option><option value="office">Ремонт офисов</option></select></div>
+              <div><label>Материалы</label><select id="advancedMaterial"><option value="1">Стандарт</option><option value="1.2">Комфорт</option><option value="1.45">Премиум</option></select></div>
+              <div><label>Срочность</label><select id="advancedUrgency"><option value="1">Обычная</option><option value="1.15">Быстрая</option><option value="1.3">Срочная</option></select></div>
+            </div>
+            <div class="calc-result top-gap-sm"><div class="kicker">Предварительный расчёт</div><div id="advancedTotal" class="calc-price">0 ₽</div><div id="advancedNote" class="kicker top-gap-xs"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cartSection">
+      <div class="container">
+        <span class="badge-soft">Корзина</span>
+        <h2 class="section-title top-gap">Выбранные позиции</h2>
+        <div class="cart-card">
+          <div id="cartEmpty" class="cart-empty">В корзине пока ничего нет.</div>
+          <ul id="cartList" class="cart-list"></ul>
+          <div class="cart-footer">
+            <strong>Итог: <span id="cartTotal">0 ₽</span></strong>
+            <div class="action-wrap"><button class="btn btn-ghost" id="cartRequestBtn" type="button">Оставить заявку по выбранному</button><button class="btn btn-brand" id="openPaymentBtn" type="button">Перейти к оплате</button><button class="btn btn-ghost" id="clearCartBtn" type="button">Очистить корзину</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <span class="badge-soft">О компании</span>
+        <h2 class="section-title top-gap">Ремстройкапитал</h2>
+        <div class="about-wrap top-gap-lg fade-up">
+          <p class="section-subtitle">Компания выполняет комплексные строительные, фасадные, кровельные и отделочные работы. Мы берём на себя организацию процесса, помогаем подобрать материалы под бюджет и держим заказчика в курсе по каждому этапу.</p>
+          <div class="about-metrics" aria-label="Показатели компании">
+            <div><strong>Договор</strong><span>фиксируем объём, сроки и ответственность</span></div>
+            <div><strong>Смета</strong><span>показываем стоимость до старта работ</span></div>
+            <div><strong>Контроль</strong><span>согласуем этапы и сдаём результат</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container"><span class="badge-soft">FAQ</span><h2 class="section-title top-gap">Частые вопросы</h2><div class="faq-list" id="faqList"></div></div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <span class="badge-soft">Отзывы клиентов</span>
+        <h2 class="section-title top-gap">Что говорят пользователи</h2>
+        <div class="reviews-grid" id="reviewsGrid"></div>
+        <div class="cta top-gap-lg">
+          <div class="grid grid-2">
+            <div>
+              <h3 class="white-title">Оставить отзыв или задать вопрос</h3>
+              <p class="section-subtitle white-muted">Отзыв могут оставить зарегистрированные пользователи.</p>
+            </div>
+            <form id="reviewForm" class="form-grid">
+              <div class="form-full"><select id="reviewRating"><option value="5">5 звёзд</option><option value="4">4 звезды</option><option value="3">3 звезды</option><option value="2">2 звезды</option><option value="1">1 звезда</option></select></div>
+              <div class="form-full"><textarea id="reviewText" placeholder="Напишите отзыв, пожелание или вопрос"></textarea></div>
+              <div class="form-full"><button class="btn btn-brand" type="submit">Отправить отзыв</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="request">
+      <div class="container">
+        <div class="cta">
+          <div class="grid grid-2">
+            <div>
+              <span class="badge-soft">Обратная связь</span>
+              <h2 class="section-title top-gap white-title">Оставьте заявку на расчёт стоимости</h2>
+              <p class="section-subtitle white-muted">Для отправки заявки пользователь должен быть зарегистрирован.</p>
+              <div id="profileStatus" class="profile-status">Для отправки заявки нужен зарегистрированный профиль.</div>
+            </div>
+            <form class="form-grid" id="requestForm">
+              <div class="form-full"><input type="text" id="name" placeholder="Ваше имя" required></div>
+              <div><input type="tel" id="phone" placeholder="Телефон" required></div>
+              <div><select id="service"><option value="">Выберите услугу</option><option>Ремонт квартиры</option><option>Фасадные работы</option><option>Кровельные работы</option><option>Ремонт офиса</option></select></div>
+              <div class="form-full"><textarea id="message" placeholder="Кратко опишите задачу"></textarea></div>
+              <div class="form-full"><button class="btn btn-brand" type="submit">Отправить заявку</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <span class="badge-soft">Контакты</span>
+        <h2 class="section-title top-gap">Свяжитесь удобным способом</h2>
+        <p class="section-subtitle">Ответим по объекту, подскажем по материалам и подготовим первичный расчёт.</p>
+        <div class="grid grid-3 top-gap-lg">
+          <a class="contact-card premium-contact contact-link" href="https://yandex.ru/maps/11316/novosibirsk-oblast/house/9_ya_tulinskaya_ulitsa_306/bEsYfwdoS0MBQFtufXVzdXlgZQ==/?ll=82.909035%2C54.924263&z=19.36" target="_blank" rel="noopener noreferrer" aria-label="Открыть адрес в Яндекс Картах"><div class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></div><h3>Адрес</h3><p class="section-subtitle">Новосибирский район, тер. снт Тулинка-2, д. 306</p></a>
+          <article class="contact-card premium-contact"><div class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.8 4.4 6c-.8.8-.8 2.1-.2 3 2.2 4.4 5.4 7.6 9.8 9.8.9.5 2.2.6 3-.2l2.2-2.2-4.1-4.1-2.3 2.3c-1.8-.9-3.5-2.6-4.4-4.4l2.3-2.3-4.1-4.1Z"/></svg></div><h3>Телефон</h3><p class="section-subtitle"><a href="tel:+79138974464">+7 913 897-44-64</a></p></article>
+          <article class="contact-card premium-contact"><div class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3.8 11.2c-.9.4-.8 1.7.1 1.9l4.2 1.2 1.6 5.1c.3.9 1.4 1.1 2 .4l2.4-2.8 4.4 3.2c.8.6 1.9.1 2.1-.9L23 5.2c.2-.9-.9-1.6-2-.2Z"/><path d="m8.2 14.2 9.5-6.3-7.4 8.3"/></svg></div><h3>Telegram</h3><p class="section-subtitle"><a href="https://t.me/killmemor1n" target="_blank">@killmemor1n</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hidden" id="adminPanelSection">
+      <div class="container">
+        <span class="badge-soft">Администрирование</span>
+        <h2 class="section-title top-gap">Панель администратора</h2>
+        <div class="grid grid-2">
+          <div class="cart-card"><h3 class="card-title">Управление заявками</h3><div id="adminEmpty" class="empty-state">Пока нет заявок от зарегистрированных пользователей.</div><div id="adminRequests" class="grid"></div></div>
+          <div class="cart-card"><h3 class="card-title">Отзывы пользователей</h3><div id="adminReviewsEmpty" class="empty-state">Пока нет отзывов.</div><div id="adminReviews" class="grid"></div></div>
+        </div>
+        <div class="cart-card top-gap-lg"><h3 class="card-title">Изменение цен</h3><div id="adminPrices" class="grid grid-2"></div></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="paymentPage" class="page">
+    <section class="detail-page payment-page">
+      <div class="container">
+        <a href="#cartSection" class="back-link" id="backFromPayment">← Назад к корзине</a>
+        <div class="payment-hero">
+          <div>
+            <span class="badge-soft">Оплата</span>
+            <h1 class="section-title top-gap">Оформление оплаты и реквизитов</h1>
+            <p class="section-subtitle">Сейчас это безопасная заявка на оплату: данные сохраняются в базе, менеджер подтверждает состав заказа и отправляет реквизиты или ссылку на оплату.</p>
+          </div>
+          <div class="payment-total-card">
+            <span>Сумма к оплате</span>
+            <strong id="paymentTotal">0 ₽</strong>
+            <p id="paymentCartNote">Корзина пока пустая.</p>
+          </div>
+        </div>
+        <div class="grid grid-2 top-gap-lg">
+          <form class="calc-card payment-form" id="paymentForm">
+            <h3 class="card-title">Данные для оплаты</h3>
+            <div class="form-grid">
+              <div class="form-full"><input type="text" id="paymentName" placeholder="Имя плательщика" required></div>
+              <div class="form-full"><input type="tel" id="paymentPhone" placeholder="Телефон для подтверждения" required></div>
+              <div class="form-full"><select id="paymentMethod"><option value="Банковская карта">Банковская карта</option><option value="Счёт для юрлица">Счёт для юрлица</option><option value="Наличные после согласования">Наличные после согласования</option></select></div>
+              <div class="form-full"><button class="btn btn-brand full-width" type="submit">Сохранить заявку на оплату</button></div>
+            </div>
+          </form>
+          <div class="detail-card payment-methods">
+            <h3 class="card-title">Как будет работать</h3>
+            <div class="detail-list">
+              <div class="detail-step"><div class="detail-step-number">1</div><div>Корзина и сумма фиксируются в заявке.</div></div>
+              <div class="detail-step"><div class="detail-step-number">2</div><div>Менеджер сверяет позиции, сроки и способ оплаты.</div></div>
+              <div class="detail-step"><div class="detail-step-number">3</div><div>После подтверждения отправляем реквизиты, счёт или платёжную ссылку.</div></div>
+            </div>
+            <div id="paymentStatus" class="profile-status top-gap-sm"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="detailPage" class="page">
+    <section class="detail-page">
+      <div class="container">
+        <a href="#catalog" class="back-link" id="backToMain">← Назад к направлениям работ</a>
+        <div class="detail-hero">
+          <div class="mock-img repair" id="detailImage">🧰</div>
+          <div class="detail-body">
+            <span class="badge-soft">Подробная страница услуги</span>
+            <h1 class="section-title top-gap" id="detailTitle"></h1>
+            <p class="section-subtitle" id="detailDescription"></p>
+          </div>
+        </div>
+        <div class="grid grid-2 top-gap-lg">
+          <div class="detail-card"><h3 class="card-title">План выполняемых работ</h3><div class="detail-list" id="detailSteps"></div></div>
+          <div class="calc-card"><h3 class="card-title">Интерактивный калькулятор</h3><div class="field-gap"><label>Площадь, м²</label><input type="number" min="1" value="10" id="areaInput"></div><div class="field-gap"><label>Направление работ</label><input type="text" id="serviceNameInput" readonly></div><div class="calc-result"><div class="kicker">Минимальная стоимость</div><div class="calc-price" id="calcTotal">0 ₽</div><div id="calcNote" class="kicker top-gap-xs"></div></div><button class="btn btn-brand full-width top-gap-sm" id="detailOrderBtn">Добавить услугу в корзину</button></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="categoryPage" class="page">
+    <section class="detail-page">
+      <div class="container">
+        <a href="#productCatalog" class="back-link" id="backToCategories">← Назад к категориям</a>
+        <div class="detail-hero">
+          <div class="mock-img kitchen" id="categoryImage">🍽️</div>
+          <div class="detail-body">
+            <span class="badge-soft">Категория товаров</span>
+            <h1 class="section-title top-gap" id="categoryTitle"></h1>
+            <p class="section-subtitle" id="categoryDescription"></p>
+          </div>
+        </div>
+        <div class="category-detail-layout top-gap-lg">
+          <div class="detail-card category-info-card">
+            <span class="card-kicker">Что входит</span>
+            <h3 class="card-title">Состав категории</h3>
+            <div class="category-feature-list" id="categoryFeatures"></div>
+          </div>
+          <div class="detail-card category-info-card">
+            <span class="card-kicker">Как работаем</span>
+            <h3 class="card-title">Комплектация под объект</h3>
+            <p class="category-note" id="categoryNote"></p>
+            <button class="btn btn-ghost full-width category-consult-btn" type="button" id="categoryConsultBtn">Обсудить комплектацию</button>
+          </div>
+        </div>
+        <div class="detail-card top-gap-lg">
+          <div class="category-section-head">
+            <div>
+              <span class="card-kicker">Плитки каталога</span>
+              <h3 class="card-title">Популярные позиции</h3>
+            </div>
+            <span class="mini-badge category-count" id="categoryCount">0</span>
+          </div>
+          <div class="category-grid category-product-grid" id="categoryGrid"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="registerModal">
+    <div class="modal-card">
+      <div class="modal-header"><h3 class="modal-title">Профиль пользователя</h3><button class="close-btn" id="closeModalBtn">×</button></div>
+      <div class="modal-body">
+        <div id="authSection">
+          <div class="tabs-row"><button class="btn btn-brand" type="button" id="showRegisterTab">Регистрация</button><button class="btn btn-ghost" type="button" id="showLoginTab">Вход</button></div>
+          <form id="registerForm" class="form-grid">
+            <div class="form-full"><input type="text" id="registerName" placeholder="Ваше имя" required></div>
+            <div class="form-full"><input type="email" id="registerEmail" placeholder="Email" required></div>
+            <div class="form-full"><input type="tel" id="registerPhone" placeholder="Телефон" required></div>
+            <div class="form-full"><input type="password" id="registerPassword" placeholder="Пароль" required></div>
+            <div class="form-full"><button class="btn btn-brand" type="submit">Зарегистрироваться</button></div>
+            <div class="form-full"><div class="profile-note">Профиль теперь сохраняется в SQLite через backend API. Администратор загружается из базы при инициализации.</div></div>
+          </form>
+          <form id="loginForm" class="form-grid hidden top-gap-sm">
+            <div class="form-full"><input type="text" id="loginValue" placeholder="Email или телефон" required></div>
+            <div class="form-full"><input type="password" id="loginPassword" placeholder="Пароль" required></div>
+            <div class="form-full"><button class="btn btn-brand" type="submit">Войти</button></div>
+          </form>
+        </div>
+        <div id="profileSection" class="hidden">
+          <h3 class="card-title" id="profileNameDisplay"></h3>
+          <div class="profile-note" id="profileRoleDisplay"></div>
+          <div class="profile-actions"><button class="btn btn-danger" type="button" id="logoutBtn">Выйти из профиля</button><button class="btn btn-ghost" type="button" id="newRegisterBtn">Снова регистрация</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="consultant-btn" href="https://t.me/killmemor1n" target="_blank">💬</a>
+  <button class="scroll-top-btn" id="scrollTopBtn">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
